@@ -1,0 +1,66 @@
+body {
+  margin:0;
+  background-color:#7a0000;
+  background-image:radial-gradient(#a01010 2px,transparent 3px);
+  background-size:26px 26px;
+  font-family:'Times New Roman',Times,serif;
+  font-size:16px;
+  color:#111
+}
+
+#main {max-width:900px; margin:0 auto; padding:16px 10px 40px}
+
+#top {background:#1a1a1a; border:6px ridge #c9a227; padding:16px; text-align:center}
+#top img {vertical-align:middle}
+#logo {
+  display:inline-block;
+  vertical-align:middle;
+  margin:0 12px;
+  font:bold 60px/1 Impact,'Arial Black',sans-serif;
+  letter-spacing:10px;
+  color:#cc0000;
+  text-shadow:3px 3px 0 #c9a227
+}
+.welkom {font:bold 15px 'Courier New',monospace; color:#c9a227; margin:10px 0 0; letter-spacing:1px}
+
+.lijn {height:10px; background:repeating-linear-gradient(90deg,#c9a227 0 20px,#1a1a1a 20px 40px); margin:10px 0; border:1px solid black}
+
+#venster {background:#c0c0c0; border:3px outset #eee; padding-bottom:14px}
+#balk {height:24px; background:linear-gradient(90deg,#cc0000,#ffd700)}
+#venster h2 {text-align:center; font:bold 19px 'Courier New',monospace; color:#7a0000; margin:12px 10px 10px; letter-spacing:1px}
+
+#boek {display:flex; align-items:center; gap:10px; padding:0 10px}
+#pagina {
+  flex:1 1 auto;
+  min-width:0;
+  width:100%;
+  max-width:560px;
+  margin:0 auto;
+  height:auto;
+  background:white;
+  border:1px solid #888;
+  box-shadow:4px 4px 0 #555
+}
+
+.knop {
+  width:52px;
+  height:52px;
+  flex:none;
+  border:3px outset #c9a227;
+  background:#c9a227;
+  color:#3a0000;
+  font:bold 24px 'Courier New',monospace;
+  cursor:pointer
+}
+.knop:active {border-style:inset}
+.knop:disabled {opacity:.35; cursor:default}
+
+.box {margin-top:14px; background:#f2ead3; border:4px double #7a0000; padding:12px; text-align:center; font:bold 18px 'Courier New',monospace; letter-spacing:2px; color:#7a0000}
+
+#onder {margin-top:24px; text-align:center; color:#e8d9a8; font:bold 13px 'Courier New',monospace}
+
+@media (max-width:500px) {
+  #logo {font-size:40px; letter-spacing:5px}
+  .knop {width:40px; height:40px; font-size:18px}
+  #boek {gap:5px; padding:0 5px}
+}
