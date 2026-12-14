@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMMY - reviews</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main">
+
+<div id="top">
+  <img src="img/ster.svg" width="50" height="50" alt="">
+  <span id="logo">COMMY</span>
+  <img src="img/ster.svg" width="50" height="50" alt="">
+  <p class="welkom">Welcome, comrade.</p>
+</div>
+
+<div class="lijn"></div>
+
+<div id="tabs">
+  <a href="index.html" class="tab">WELCOME</a>
+  <a href="regels.html" class="tab">RULES</a>
+  <a href="kaarten.html" class="tab">CARDS</a>
+  <a href="reviews.html" class="tab aan">REVIEWS</a>
+</div>
+
+<div id="venster">
+  <div id="balk"></div>
+  <h2>REVIEWS</h2>
+
+  <div id="lijst">
+    <div class="rev pin">"honestly this game is way more fun than i expected. there's so many different mechanics and the role cards make every game feel different. you can never really predict whats going to happen next, especially when people start making alliances lol"</div>
+    <div class="rev pin">"Really interesting concept, i've never played anything quite like this before. The amount of strategy involved is surprisingly good and i love how everyone has different objectives. definitely worth trying with friends."</div>
+    <div class="rev pin">"i like how much depth there is to this game. at first the rules seem a bit complicated but once you understand them it becomes really enjoyable. the different characters and abilities add alot of replayability."</div>
+    <div class="rev pin">"surprisingly well thought out game. i especially like how food management, movement and alliances all interact with eachother. you actually have to think about your decisions instead of just relying on luck."</div>
+    <div class="rev pin">"The role system is such a cool idea. having secret objectives while trying to figure out what everyone else is doing makes it really engaging. would definitely play again."</div>
+    <!-- approved ones come here -->
+  </div>
+
+  <!-- write review, it go to approve first -->
+  <div id="schrijf">
+    <h2>WRITE A REVIEW</h2>
+    <form id="form" onsubmit="stuur(event)">
+      <label for="naam">Name (not needed)</label>
+      <input id="naam" type="text" maxlength="40" placeholder="Anonymous comrade">
+      <label for="tekst">Your review</label>
+      <textarea id="tekst" rows="5" maxlength="600" required></textarea>
+      <!-- bots fill this, humans dont see it -->
+      <input id="website" type="text" tabindex="-1" autocomplete="off" class="weg">
+      <div class="onderrij">
+        <span>The Committee reads every review before it goes up.</span>
+        <button id="knopstuur" class="knop breed" type="submit">SEND</button>
+      </div>
+    </form>
+    <p id="bericht"></p>
+  </div>
+</div>
+
+<div class="box">COMING SOON ONLINE</div>
+
+<p id="onder">Now return to work.</p>
+
+</div>
+
+<script src="reviews.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COMMY - cards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main">
+
+<div id="top">
+  <img src="img/ster.svg" width="50" height="50" alt="">
+  <span id="logo">COMMY</span>
+  <img src="img/ster.svg" width="50" height="50" alt="">
+  <p class="welkom">Welcome, comrade.</p>
+</div>
+
+<div class="lijn"></div>
+
+<div id="tabs">
+  <a href="index.html" class="tab">WELCOME</a>
+  <a href="regels.html" class="tab">RULES</a>
+  <a href="kaarten.html" class="tab aan">CARDS</a>
+  <a href="reviews.html" class="tab">REVIEWS</a>
+</div>
+
+<!-- all cards, click for big -->
+<div id="venster">
+  <div id="balk"></div>
+  <h2>CARDS</h2>
+  <div id="kaarten">
+    <img src="img/kaarten/kaart1.jpg" alt="Karl Marx" onclick="kijk(1)">
+    <img src="img/kaarten/kaart2.jpg" alt="Anton Pannekoek" onclick="kijk(2)">
+    <img src="img/kaarten/kaart3.jpg" alt="Friedrich Engels" onclick="kijk(3)">
+    <img src="img/kaarten/kaart4.jpg" alt="Karl Liebknecht" onclick="kijk(4)">
+    <img src="img/kaarten/kaart5.jpg" alt="Fidel Castro" onclick="kijk(5)">
+    <img src="img/kaarten/kaart6.jpg" alt="Che Guevara" onclick="kijk(6)">
+    <img src="img/kaarten/kaart7.jpg" alt="Karl Kautsky" onclick="kijk(7)">
+    <img src="img/kaarten/kaart8.jpg" alt="Deng Xiaoping" onclick="kijk(8)">
+    <img src="img/kaarten/kaart9.jpg" alt="Eduard Bernstein" onclick="kijk(9)">
+    <img src="img/kaarten/kaart10.jpg" alt="Enver Pasha" onclick="kijk(10)">
+    <img src="img/kaarten/kaart11.jpg" alt="Nicholas Romanov II" onclick="kijk(11)">
+    <img src="img/kaarten/kaart12.jpg" alt="Kim Jong-un" onclick="kijk(12)">
+    <img src="img/kaarten/kaart13.jpg" alt="Jean Jaures" onclick="kijk(13)">
+    <img src="img/kaarten/kaart14.jpg" alt="Antonio Gramsci" onclick="kijk(14)">
+    <img src="img/kaarten/kaart15.jpg" alt="Benito Mussolini" onclick="kijk(15)">
+    <img src="img/kaarten/kaart16.jpg" alt="Adolf Hitler" onclick="kijk(16)">
+    <img src="img/kaarten/kaart17.jpg" alt="Karl Kropotkin" onclick="kijk(17)">
+    <img src="img/kaarten/kaart18.jpg" alt="Max Stirner" onclick="kijk(18)">
+    <img src="img/kaarten/kaart19.jpg" alt="Thomas Sankara" onclick="kijk(19)">
+    <img src="img/kaarten/kaart20.jpg" alt="Vladimir Lenin" onclick="kijk(20)">
+    <img src="img/kaarten/kaart21.jpg" alt="Leon Trotsky" onclick="kijk(21)">
+    <img src="img/kaarten/kaart22.jpg" alt="Enver Hoxha" onclick="kijk(22)">
+    <img src="img/kaarten/kaart23.jpg" alt="Rosa Luxemburg" onclick="kijk(23)">
+    <img src="img/kaarten/kaart24.jpg" alt="Ho Chi Minh" onclick="kijk(24)">
+    <img src="img/kaarten/kaart25.jpg" alt="Mao Zedong" onclick="kijk(25)">
+    <img src="img/kaarten/kaart26.jpg" alt="Pol Pot" onclick="kijk(26)">
+    <img src="img/kaarten/kaart27.jpg" alt="Nikita Krushchev" onclick="kijk(27)">
+    <img src="img/kaarten/kaart28.jpg" alt="Nicolae Ceausescu" onclick="kijk(28)">
+    <img src="img/kaarten/kaart29.jpg" alt="Joseph Stalin" onclick="kijk(29)">
+  </div>
+</div>
+
+<div class="box">COMING SOON ONLINE</div>
+
+<p id="onder">Now return to work.</p>
+
+</div>
+
+<!-- big card -->
+<div id="groot" onclick="dicht()">
+  <button class="knop" onclick="ander(-1, event)" aria-label="Previous card">&lt;</button>
+  <img id="grootkaart" src="img/kaarten/kaart1.jpg" alt="" onclick="event.stopPropagation()">
+  <button class="knop" onclick="ander(1, event)" aria-label="Next card">&gt;</button>
+  <button id="weg" class="knop" onclick="dicht()" aria-label="Close">X</button>
+</div>
+
+<script src="kaarten.js"></script>
+</body>
+</html>

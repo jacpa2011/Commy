@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>COMMY - approve</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main">
+
+<div id="venster">
+  <div id="balk"></div>
+  <h2>REVIEW <span id="nr"></span></h2>
+  <!-- only for the Committee -->
+  <div class="tekstvak" style="text-align:center">
+    <button class="knop breed" onclick="doe('ok')">APPROVE</button>
+    <button class="knop breed" onclick="doe('weg')">DELETE</button>
+    <p id="bericht"></p>
+  </div>
+</div>
+
+</div>
+
+<script>
+var FUNCTIE = "https://txdbesnykzxmellavwuh.supabase.co/functions/v1/reviews"
+var p = new URLSearchParams(location.search)
+document.getElementById("nr").textContent = "#" + p.get("id")
+
+function doe(actie) {
+  document.getElementById("bericht").textContent = "Wait..."
+  fetch(FUNCTIE, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ id: Number(p.get("id")), actie: actie, key: p.get("key") })
+  })
+  .then(function(r) {
+    if (r.ok) document.getElementById("bericht").textContent = actie == "ok" ? "Approved." : "Deleted."
+    else document.getElementById("bericht").textContent = "Did not work (" + r.status + ")"
+  })
+  .catch(function() {
+    document.getElementById("bericht").textContent = "Did not work, no connection"
+  })
+}
+</script>
+</body>
+</html>
