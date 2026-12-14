@@ -26,11 +26,17 @@
   <a href="reviews.html" class="tab">REVIEWS</a>
 </div>
 
-<!-- all cards, click for big -->
 <div id="venster">
   <div id="balk"></div>
   <h2>CARDS</h2>
-  <div id="kaarten">
+
+  <!-- subtabs: role cards and event cards -->
+  <div id="subtabs">
+    <button id="subrol" class="subtab aan" onclick="toon('rol')">ROLE CARDS</button>
+    <button id="subgeb" class="subtab" onclick="toon('geb')">EVENT CARDS</button>
+  </div>
+
+  <div id="rolgrid" class="kaartgrid">
     <img src="img/kaarten/kaart1.jpg" alt="Karl Marx" onclick="kijk(1)">
     <img src="img/kaarten/kaart2.jpg" alt="Anton Pannekoek" onclick="kijk(2)">
     <img src="img/kaarten/kaart3.jpg" alt="Friedrich Engels" onclick="kijk(3)">
@@ -60,6 +66,20 @@
     <img src="img/kaarten/kaart27.jpg" alt="Nikita Krushchev" onclick="kijk(27)">
     <img src="img/kaarten/kaart28.jpg" alt="Nicolae Ceausescu" onclick="kijk(28)">
     <img src="img/kaarten/kaart29.jpg" alt="Joseph Stalin" onclick="kijk(29)">
+    <img src="img/kaarten/kaart30.jpg" alt="Josip Broz Tito" onclick="kijk(30)">
+  </div>
+
+  <div id="gebgrid" class="kaartgrid" style="display:none">
+    <img src="img/kaarten/event1.jpg" alt="Fall Gelb" onclick="kijk(1)">
+    <img src="img/kaarten/event2.jpg" alt="The Holodomor" onclick="kijk(2)">
+    <img src="img/kaarten/event3.jpg" alt="The Red Terror" onclick="kijk(3)">
+    <img src="img/kaarten/event4.jpg" alt="The October Revolution" onclick="kijk(4)">
+    <img src="img/kaarten/event5.jpg" alt="Hemorrhagic stroke" onclick="kijk(5)">
+    <img src="img/kaarten/event6.jpg" alt="The Holocaust" onclick="kijk(6)">
+    <img src="img/kaarten/event7.jpg" alt="Operation Utka" onclick="kijk(7)">
+    <img src="img/kaarten/event8.jpg" alt="The Great Purge" onclick="kijk(8)">
+    <img src="img/kaarten/event9.jpg" alt="The Berlin Wall" onclick="kijk(9)">
+    <img src="img/kaarten/event10.jpg" alt="No war, no peace" onclick="kijk(10)">
   </div>
 </div>
 
@@ -72,7 +92,7 @@
 <!-- big card -->
 <div id="groot" onclick="dicht()">
   <button class="knop" onclick="ander(-1, event)" aria-label="Previous card">&lt;</button>
-  <img id="grootkaart" src="img/kaarten/kaart1.jpg" alt="" onclick="event.stopPropagation()">
+  <img id="grootkaart" src="" alt="" onclick="event.stopPropagation()">
   <button class="knop" onclick="ander(1, event)" aria-label="Next card">&gt;</button>
   <button id="weg" class="knop" onclick="dicht()" aria-label="Close">X</button>
 </div>

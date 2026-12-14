@@ -1,5 +1,6 @@
 body {
   margin:0;
+  overflow-x:hidden;
   background-color:#7a0000;
   background-image:radial-gradient(#a01010 2px,transparent 3px);
   background-size:26px 26px;
@@ -60,13 +61,18 @@ body {
 #onder {margin-top:24px; text-align:center; color:#e8d9a8; font:bold 13px 'Courier New',monospace}
 
 @media (max-width:500px) {
-  #logo {font-size:40px; letter-spacing:5px}
+  #logo {font-size:34px; letter-spacing:3px; margin:0 6px}
   .knop {width:40px; height:40px; font-size:18px}
   #boek {gap:5px; padding:0 5px}
+  #tabs {padding-left:4px}
+  .tab {padding:7px 9px; font-size:12px; letter-spacing:0; border-width:2px}
+  #venster h2 {letter-spacing:0}
+  .tekstvak {font-size:16px}
+  .box {font-size:15px; letter-spacing:1px}
 }
 
 /* tabs */
-#tabs {display:flex; gap:4px; padding-left:10px}
+#tabs {display:flex; flex-wrap:wrap; gap:4px; padding-left:10px}
 .tab {
   display:inline-block;
   padding:8px 18px;
@@ -113,5 +119,14 @@ body {
 #form input, #form textarea {font:16px 'Times New Roman',Times,serif; padding:8px; border:2px inset #ccc; background:white; width:100%; box-sizing:border-box}
 .onderrij {display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font:13px 'Courier New',monospace; color:#555}
 .breed {width:auto; padding:0 18px; font-size:16px}
-.weg {position:absolute; left:-9999px; width:1px; height:1px}
+#form .weg {position:absolute; left:0; top:0; width:1px; height:1px; padding:0; border:0; overflow:hidden; clip:rect(0 0 0 0)}
 #bericht {font:bold 15px 'Courier New',monospace; color:#7a0000; text-align:center}
+
+/* card subtabs + grids */
+#subtabs {display:flex; gap:6px; justify-content:center; flex-wrap:wrap; margin:0 10px 12px; padding:0 10px}
+.subtab {padding:6px 16px; min-height:40px; background:#b00000; color:#ffde6b; border:2px outset #e05a5a; font:bold 13px 'Courier New',monospace; letter-spacing:1px; cursor:pointer}
+.subtab:hover {background:#8a0000}
+.subtab.aan {background:#7a0000; color:#fff; border-style:inset}
+.kaartgrid {display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; padding:0 10px}
+.kaartgrid img {width:100%; height:auto; cursor:pointer; border:2px solid #888; display:block}
+.kaartgrid img:hover {border-color:#cc0000}

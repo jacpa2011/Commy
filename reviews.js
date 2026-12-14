@@ -1,5 +1,6 @@
 var ADRES = "https://txdbesnykzxmellavwuh.supabase.co"
 var KEY = "sb_publishable_d6Cw3QxOoigovtql93d71w_wFabQCGR"
+var FUNCTIE = ADRES + "/functions/v1/reviews"
 
 // get approved reviews, newest first
 function laad() {
@@ -35,26 +36,32 @@ function stuur(e) {
     return
   }
 
+  // the cloudflare check, no token = not done yet
+  var token = ""
+  if (window.turnstile) token = turnstile.getResponse()
+  if (!token) {
+    bericht.textContent = "Please wait for the check to finish, comrade."
+    return
+  }
+
   document.getElementById("knopstuur").disabled = true
-  fetch(ADRES + "/rest/v1/reviews", {
+  fetch(FUNCTIE, {
     method: "POST",
-    headers: {
-      apikey: KEY,
-      "Content-Type": "application/json",
-      Prefer: "return=minimal"
-    },
-    body: JSON.stringify({ naam: naam == "" ? null : naam, tekst: tekst })
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ naam: naam, tekst: tekst, token: token })
   })
   .then(function(r) {
     if (r.ok) klaar()
     else {
       bericht.textContent = "Something went wrong, try again later comrade."
       document.getElementById("knopstuur").disabled = false
+      if (window.turnstile) turnstile.reset()
     }
   })
   .catch(function() {
     bericht.textContent = "Something went wrong, try again later comrade."
     document.getElementById("knopstuur").disabled = false
+    if (window.turnstile) turnstile.reset()
   })
 }
 

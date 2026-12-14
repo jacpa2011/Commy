@@ -49,6 +49,7 @@
       <textarea id="tekst" rows="5" maxlength="600" required></textarea>
       <!-- bots fill this, humans dont see it -->
       <input id="website" type="text" tabindex="-1" autocomplete="off" class="weg">
+      <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
       <div class="onderrij">
         <span>The Committee reads every review before it goes up.</span>
         <button id="knopstuur" class="knop breed" type="submit">SEND</button>
@@ -64,6 +65,7 @@
 
 </div>
 
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="reviews.js"></script>
 </body>
 </html>
