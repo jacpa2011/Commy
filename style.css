@@ -57,6 +57,8 @@ body {
 .knop:disabled {opacity:.35; cursor:default}
 
 .box {margin-top:14px; background:#f2ead3; border:4px double #7a0000; padding:12px; text-align:center; font:bold 18px 'Courier New',monospace; letter-spacing:2px; color:#7a0000}
+.box a {color:#b00000; text-decoration:underline}
+.box a:hover {color:#e00000}
 
 #onder {margin-top:24px; text-align:center; color:#e8d9a8; font:bold 13px 'Courier New',monospace}
 

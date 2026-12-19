@@ -1,5 +1,5 @@
 var pag = 1
-var max = 9
+var max = 10
 
 // go page +1 or -1, not more then max
 function ga(x) {
