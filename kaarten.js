@@ -1,5 +1,5 @@
 var rolMax = 30
-var gebMax = 10
+var gebMax = 15
 var set = "rol"
 var nu = 0
 
