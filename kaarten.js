@@ -1,4 +1,4 @@
-var rolMax = 30
+var rolMax = 35
 var gebMax = 25
 var set = "rol"
 var nu = 0
